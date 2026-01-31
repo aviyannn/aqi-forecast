@@ -1,0 +1,10 @@
+python-dotenv
+requests
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+lightgbm
+xgboost
+jupyter
